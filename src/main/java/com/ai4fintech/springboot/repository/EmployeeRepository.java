@@ -1,7 +1,11 @@
 package com.ai4fintech.springboot.repository;
+
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
+import com.ai4fintech.springboot.model.Employee;
 
-public class EmployeeRepository extends JpaRepository {
+@Repository
+public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
 }
